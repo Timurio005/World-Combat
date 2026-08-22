@@ -381,7 +381,7 @@
     <div id="business-modal" class="modal-overlay">
         <div class="modal-content w-full max-w-4xl">
             <div class="flex justify-between items-center mb-6">
-                <h2 class="text-2xl font-bold text-gray-800">Открыть новый бизнес</h2>
+                <h2 class="text-2xl font-bold text-gray-800">Открыть новые бизнесы или тренировки</h2>
                 <button id="close-modal" class="text-gray-500 hover:text-gray-700">
                     <i class="fas fa-times text-xl"></i>
                 </button>
@@ -418,7 +418,7 @@
                     <div class="flex justify-between items-center mb-6">
                         <div class="counter bg-blue-100/80 text-blue-800 px-4 py-2 rounded-full font-semibold">
                             <span class="currency-icon"></span>
-                            <span id="coins">0</span> RCC
+                            <span id="coins">0</span> 
                         </div>
                         <div class="counter bg-green-100/80 text-green-800 px-4 py-2 rounded-full font-semibold">
                             <i class="fas fa-bolt mr-2"></i>
@@ -428,17 +428,17 @@
                     
                     <div class="flex justify-between items-center mb-6">
                         <h2 class="text-xl font-bold text-gray-800 flex items-center">
-                            <i class="fas fa-business-time mr-3 text-green-500"></i> Ваши бизнесы
+                            <i class="fas fa-business-time mr-3 text-green-500"></i> Ваши тренировки и бизнесы
                         </h2>
                         <button id="open-business-modal" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg font-medium transition flex items-center pulse-button">
-                            <i class="fas fa-plus mr-2"></i> Открыть бизнес
+                            <i class="fas fa-plus mr-2"></i> Открыть тренировку или бизнес
                         </button>
                     </div>
                     
                     <div class="space-y-4" id="owned-businesses">
                      
                         <div class="bg-yellow-50/80 border border-yellow-200 rounded-lg p-4 text-center">
-                            <p class="text-yellow-700">У вас пока нет бизнесов. Нажмите "Открыть бизнес", чтобы начать!</p>
+                            <p class="text-yellow-700">У вас пока нет тренировок и бизнеса. Нажмите "Открыть тренировку или бизнес", чтобы начать развитие</p>
                         </div>
                     </div>
                     
@@ -452,8 +452,8 @@
                             <div class="global-upgrade p-4 rounded-lg border border-blue-200 transition">
                                 <div class="flex justify-between items-start">
                                     <div>
-                                        <h3 class="font-semibold text-gray-800">Эффективность бизнеса</h3>
-                                        <p class="text-sm text-gray-600 mb-2">Увеличивает доход всех бизнесов на 10%</p>
+                                        <h3 class="font-semibold text-gray-800">Эффективность тренировок</h3>
+                                        <p class="text-sm text-gray-600 mb-2">Увеличивает успех всех тренировок на 10%</p>
                                     </div>
                                     <button onclick="buyGlobalUpgrade('business-efficiency')" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-medium transition">
                                         <span class="currency-icon"></span>
@@ -465,8 +465,8 @@
                             <div class="global-upgrade p-4 rounded-lg border border-blue-200 transition">
                                 <div class="flex justify-between items-start">
                                     <div>
-                                        <h3 class="font-semibold text-gray-800">Автоматизация</h3>
-                                        <p class="text-sm text-gray-600 mb-2">Сокращает интервал получения дохода с 15 до 12 секунд</p>
+                                        <h3 class="font-semibold text-gray-800">Сокращение интервала</h3>
+                                        <p class="text-sm text-gray-600 mb-2">Сокращает интервал получения успеха с 15 до 12 секунд</p>
                                     </div>
                                     <button onclick="buyGlobalUpgrade('automation')" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-medium transition">
                                         <span class="currency-icon"></span>
@@ -478,8 +478,8 @@
                             <div class="global-upgrade p-4 rounded-lg border border-blue-200 transition">
                                 <div class="flex justify-between items-start">
                                     <div>
-                                        <h3 class="font-semibold text-gray-800">Премиум клиенты</h3>
-                                        <p class="text-sm text-gray-600 mb-2">Увеличивает доход всех бизнесов на 25%</p>
+                                        <h3 class="font-semibold text-gray-800">Премиум тренера</h3>
+                                        <p class="text-sm text-gray-600 mb-2">Увеличивает успех тренировок и бизнеса на 25%</p>
                                     </div>
                                     <button onclick="buyGlobalUpgrade('premium-clients')" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-medium transition">
                                         <span class="currency-icon"></span>
@@ -491,8 +491,8 @@
                             <div class="global-upgrade p-4 rounded-lg border border-blue-200 transition">
                                 <div class="flex justify-between items-start">
                                     <div>
-                                        <h3 class="font-semibold text-gray-800">Оптимизация</h3>
-                                        <p class="text-sm text-gray-600 mb-2">Сокращает интервал получения дохода с 12 до 10 секунд</p>
+                                        <h3 class="font-semibold text-gray-800">Сокращение интервал тренировок и бизнеса</h3>
+                                        <p class="text-sm text-gray-600 mb-2">Сокращает интервал получения успеха с 12 до 10 секунд</p>
                                     </div>
                                     <button onclick="buyGlobalUpgrade('optimization')" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-medium transition">
                                         <span class="currency-icon"></span>
@@ -504,8 +504,8 @@
                             <div class="global-upgrade p-4 rounded-lg border border-blue-200 transition">
                                 <div class="flex justify-between items-start">
                                     <div>
-                                        <h3 class="font-semibold text-gray-800">Маркетинг</h3>
-                                        <p class="text-sm text-gray-600 mb-2">Увеличивает доход всех бизнесов на 15%</p>
+                                        <h3 class="font-semibold text-gray-800">Увелечение успеха тренировок и бизнеса</h3>
+                                        <p class="text-sm text-gray-600 mb-2">Увеличивает успех тренировок и бизнеса на 15%</p>
                                     </div>
                                     <button onclick="buyGlobalUpgrade('marketing')" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-medium transition">
                                         <span class="currency-icon"></span>
@@ -517,8 +517,8 @@
                             <div class="global-upgrade p-4 rounded-lg border border-blue-200 transition">
                                 <div class="flex justify-between items-start">
                                     <div>
-                                        <h3 class="font-semibold text-gray-800">Франшиза</h3>
-                                        <p class="text-sm text-gray-600 mb-2">Удваивает доход всех бизнесов</p>
+                                        <h3 class="font-semibold text-gray-800">Удвоение успеха тренировок и бизнеса</h3>
+                                        <p class="text-sm text-gray-600 mb-2">Удваивает успех всех тренировок и бизнеса</p>
                                     </div>
                                     <button onclick="buyGlobalUpgrade('franchise')" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-medium transition">
                                         <span class="currency-icon"></span>
@@ -538,14 +538,14 @@
         <div class="container mx-auto px-4 py-3">
         <div class="flex justify-around">
   
-            <a href="menu.html" class="nav-item flex flex-col items-center text-gray-600 hover:text-blue-500">
+            <a href="index.html" class="nav-item flex flex-col items-center text-gray-600 hover:text-blue-500">
                 <i class="fas fa-bars text-2xl mb-1"></i>
                 <span class="text-xs">Меню</span>
             </a>
           >
             <a href="business.html" class="nav-item flex flex-col items-center text-green-500">
                 <i class="fas fa-business-time text-2xl mb-1"></i>
-                <span class="text-xs">Бизнес</span>
+                <span class="text-xs">тренировки</span>
             </a>
             
         
@@ -579,32 +579,32 @@
  
         const globalUpgrades = {
             'business-efficiency': {
-                name: 'Эффективность бизнеса',
-                description: 'Увеличивает доход всех бизнесов на 10%',
-                price: 100000,
+                name: 'Эффективность тренировок',
+                description: 'Увеличивает успех всех тренировок на 10%',
+                price: 10000,
                 purchased: false,
                 effect: () => { businessMultiplier *= 1.10; }
             },
     
             'premium-clients': {
-                name: 'Премиум клиенты',
-                description: 'Увеличивает доход всех бизнесов на 25%',
-                price: 1000000,
+                name: 'Премиум тренера',
+                description: 'Увеличивает успех всех тренировок на 25%',
+                price: 15000,
                 purchased: false,
                 effect: () => { businessMultiplier *= 1.25; }
             },
         
             'marketing': {
-                name: 'Маркетинг',
-                description: 'Увеличивает доход всех бизнесов на 15%',
-                price: 750000,
+                name: 'Увеличение тренировок на 15%',
+                description: 'Увеличивает успех всех тренировок на 15%',
+                price: 7500,
                 purchased: false,
                 effect: () => { businessMultiplier *= 1.15; }
             },
             'franchise': {
-                name: 'Франшиза',
-                description: 'Удваивает доход всех бизнесов',
-                price: 500000000,
+                name: 'Удвоение (Х2)',
+                description: 'Удваивает успех всех тренировок',
+                price: 50000,
                 purchased: false,
                 effect: () => { businessMultiplier *= 2; }
             }
@@ -612,13 +612,13 @@
         
        
         const businessCategories = {
-            'all': 'Все',
-            'food': 'Еда',
+            'relax': 'Релакс, отдых',
+            'food': 'Питание',
             'entertainment': 'Развлечения',
             'services': 'Услуги',
             'tech': 'Технологии',
             'education': 'Образование',
-            'retail': 'Розница'
+            'retail': 'Тренировки'
         };
         
      
@@ -627,173 +627,143 @@
                 id: 'library',
                 name: 'Библиотека',
                 description: 'Тихий уголок для любителей чтения',
-                basePrice: 5000,
-                baseIncome: 3,
+                basePrice: 150,
                 icon: 'fas fa-book',
                 category: 'education',
                 upgrades: [
                     {
                         name: 'Дополнительные книги',
-                        description: 'Увеличивает доход на 2 RCC',
-                        price: 1000,
-                        incomeIncrease: 2
+                        description: 'Увеличивает знание',
+                        price: 200,
                     },
                     {
                         name: 'Кофейный уголок',
-                        description: 'Увеличивает доход на 2 RCC',
-                        price: 2500,
-                        incomeIncrease: 2
+                        description: 'Уютный отдых в кофейне',
+                        price: 250,
                     },
                     {
                         name: 'Читальный зал',
-                        description: 'Увеличивает доход на 5 RCC',
-                        price: 5500,
-                        incomeIncrease: 5
+                        description: 'Рассбься в читательном зале, занимаясь чтением',
+                        price: 350,
                     }
                 ]
             },
             {
                 id: 'museum',
                 name: 'Музей',
-                description: 'Хранитель истории и искусства',
-                basePrice: 10000,
-                baseIncome: 10,
+                description: 'Посетите музей',
+                basePrice: 1500,
                 icon: 'fas fa-landmark',
                 category: 'entertainment',
                 upgrades: [
                     {
                         name: 'Новая экспозиция',
-                        description: 'Увеличивает доход на 4 RCC',
-                        price: 4500,
-                        incomeIncrease: 4
+                        description: 'Взгляните на новые экспозиции, приобрети их и зарабатывай',
+                        price: 3500,
+                        incomeIncrease: 1000
                     },
                     {
                         name: 'Аудиогиды',
-                        description: 'Увеличивает доход на 8 RCC',
-                        price: 9500,
-                        incomeIncrease: 8
+                        description: 'Купи доп.услугу, если хочешь пройтись по музею с аудиогидом',
+                        price: 2500,
                     },
                     {
                         name: 'Кафе для посетителей',
-                        description: 'Увеличивает доход на 15 RCC',
-                        price: 17000,
-                        incomeIncrease: 15
+                        description: 'Посети кофейню, перекуси чего-нибудь вкусного',
+                        price: 700,
                     }
                 ]
             },
             {
                 id: 'theater',
                 name: 'Театр',
-                description: 'Место, где оживают истории',
-                basePrice: 20000,
-                baseIncome: 20,
+                description: 'Посетите музей',
+                basePrice: 1500,
                 icon: 'fas fa-theater-masks',
                 category: 'entertainment',
                 upgrades: [
                     {
                         name: 'Новый репертуар',
-                        description: 'Увеличивает доход на 8 RCC',
-                        price: 9500,
-                        incomeIncrease: 8
-                    },
-                    {
-                        name: 'Реконструкция зала',
-                        description: 'Увеличивает доход на 20 RCC',
-                        price: 22000,
-                        incomeIncrease: 20
+                        description: 'Взгляните на новый репертуар, приобрети их и зарабатывай',
+                        price: 3500,
+                        incomeIncrease: 400
                     },
                     {
                         name: 'Известные актеры',
-                        description: 'Увеличивает доход на 45 RCC',
-                        price: 52000,
-                        incomeIncrease: 45
+                        description: 'Взгляни на известных актеров и сфотографируйся на память!',
+                        price: 2000,
                     }
                 ]
             },
             {
                 id: 'gallery',
                 name: 'Художественная галерея',
-                description: 'Пространство для современного искусства',
-                basePrice: 55000,
-                baseIncome: 45,
+                description: 'Посетите художественную галерею',
+                basePrice: 1500,
                 icon: 'fas fa-palette',
                 category: 'entertainment',
                 upgrades: [
                     {
-                        name: 'Выставка известного художника',
-                        description: 'Увеличивает доход на 25 RCC',
-                        price: 27000,
-                        incomeIncrease: 25
+                        name: 'Выставка известных художников',
+                        description: 'Посетите выставку известных художников',
+                        price: 1000,
                     },
                     {
                         name: 'Мастер-классы',
-                        description: 'Увеличивает доход на 45 RCC',
-                        price: 52000,
-                        incomeIncrease: 45
+                        description: 'Посети мастер-класс',
+                        price: 1500,
                     },
                     {
                         name: 'Кафе с видом на город',
-                        description: 'Увеличивает доход на 80 RCC',
-                        price: 102000,
-                        incomeIncrease: 80
+                        description: 'Приобрети кафе с видом на город и зарабатывай',
+                        price: 5000,
+                        incomeIncrease: 1100
+
                     }
                 ]
             },
             {
                 id: 'cafe',
                 name: 'Кафе',
-                description: 'Уютное место для кофе и десертов',
-                basePrice: 7000,
-                baseIncome: 7,
+                description: 'Посети кофейню, где самый вкусный десерт в мире',
+                basePrice: 1500,
                 icon: 'fas fa-coffee',
                 category: 'food',
                 upgrades: [
                     {
-                        name: 'Дополнительное меню',
-                        description: 'Увеличивает доход на 3 RCC',
-                        price: 1500,
-                        incomeIncrease: 3
+                        name: 'Аренда столика на веранде',
+                        description: 'Проведи время на веранде в кофейне, где самый вкусный десерт',
+                        price: 500,
                     },
                     {
-                        name: 'Веранда',
-                        description: 'Увеличивает доход на 5 RCC',
-                        price: 5500,
-                        incomeIncrease: 5
-                    },
-                    {
-                        name: 'Кондитерская',
-                        description: 'Увеличивает доход на 10 RCC',
-                        price: 10500,
-                        incomeIncrease: 10
+                        name: 'Самый вкусныйдесерт в мире',
+                        description: 'Попробуй самый вкусный десерт в мире',
+                        price: 900,
                     }
                 ]
             },
             {
                 id: 'restaurant',
                 name: 'Ресторан',
-                description: 'Высокая кухня и изысканные блюда',
-                basePrice: 20000,
-                baseIncome: 20,
+                description: 'Посети ресторан с очень вкусной кухней и изысканными блюдами',
+                basePrice: 1500,
                 icon: 'fas fa-utensils',
                 category: 'food',
                 upgrades: [
                     {
                         name: 'Шеф-повар',
-                        description: 'Увеличивает доход на 6 RCC',
-                        price: 6000,
-                        incomeIncrease: 6
+                        description: 'Экслюзивное блюдо от шеф-повара',
+                        price: 700,
                     },
                     {
                         name: 'Винотека',
-                        description: 'Увеличивает доход на 12 RCC',
-                        price: 15500,
-                        incomeIncrease: 12
+                        description: 'Побалуй себя, выпей вина',
+                        price: 1000,
                     },
                     {
                         name: 'Летняя терраса',
-                        description: 'Увеличивает доход на 30 RCC',
-                        price: 40000,
-                        incomeIncrease: 30
+                        description: 'Проведи время в ресторане на свежем воздухе',
+                        price: 1500,
                     }
                 ]
             },
@@ -801,28 +771,24 @@
                 id: 'gym',
                 name: 'Спортзал',
                 description: 'Здоровье и фитнес для всех',
-                basePrice: 18000,
-                baseIncome: 15,
+                basePrice: 1500,
                 icon: 'fas fa-dumbbell',
                 category: 'services',
                 upgrades: [
                     {
                         name: 'Тренажеры',
-                        description: 'Увеличивает доход на 3 RCC',
-                        price: 5000,
-                        incomeIncrease: 3
+                        description: 'Занятие на тренажере',
+                        price: 500,
                     },
                     {
                         name: 'Бассейн',
-                        description: 'Увеличивает доход на 12 RCC',
-                        price: 15000,
-                        incomeIncrease: 12
+                        description: 'Поплавай в бассейне',
+                        price: 500,
                     },
                     {
                         name: 'Персональные тренеры',
-                        description: 'Увеличивает доход на 28 RCC',
-                        price: 30000,
-                        incomeIncrease: 28
+                        description: 'Возьми персонального тренера!',
+                        price: 1000,
                     }
                 ]
             },
@@ -830,28 +796,24 @@
                 id: 'salon',
                 name: 'Салон красоты',
                 description: 'Уход и красота для каждого',
-                basePrice: 24000,
-                baseIncome: 20,
+                basePrice: 1500,
                 icon: 'fas fa-spa',
                 category: 'services',
                 upgrades: [
                     {
-                        name: 'Маникюрный кабинет',
-                        description: 'Увеличивает доход на 7 RCC',
-                        price: 7000,
-                        incomeIncrease: 7
+                        name: 'Маникюр и педикюр',
+                        description: 'Сделай свои руки и ноги еще аккуратнее',
+                        price: 700,
                     },
                     {
                         name: 'SPA-зона',
-                        description: 'Увеличивает доход на 20 RCC',
-                        price: 20000,
-                        incomeIncrease: 20
+                        description: 'Расслабься в SPA-зоне',
+                        price: 800,
                     },
                     {
                         name: 'Экспресс-процедуры',
-                        description: 'Увеличивает доход на 30 RCC',
-                        price: 40000,
-                        incomeIncrease: 30
+                        description: 'Тебе это точно понравиться! обязательно попробуй',
+                        price: 900,
                     }
                 ]
             },
@@ -859,116 +821,100 @@
                 id: 'electronics',
                 name: 'Магазин электроники',
                 description: 'Новейшие гаджеты и техника',
-                basePrice: 42000,
-                baseIncome: 30,
+                basePrice: 100,
                 icon: 'fas fa-laptop',
                 category: 'retail',
                 upgrades: [
                     {
-                        name: 'Расширенный ассортимент',
-                        description: 'Увеличивает доход на 20 RCC',
-                        price: 20000,
-                        incomeIncrease: 20
+                        name: 'Обнови телефон',
+                        description: 'Новейший IPhone',
+                        price: 5000,
                     },
                     {
-                        name: 'Сервисный центр',
-                        description: 'Увеличивает доход на 30 RCC',
-                        price: 40000,
-                        incomeIncrease: 30
+                        name: 'Компьютер, ноутбуки',
+                        description: 'Все что пожелаешь у нас имеется',
+                        price: 3000,
                     },
                     {
-                        name: 'Онлайн-магазин',
-                        description: 'Увеличивает доход на 50 RCC',
-                        price: 80000,
-                        incomeIncrease: 50
+                        name: 'Планшеты',
+                        description: 'Купи себе новый. крутой планшет',
+                        price: 1000,
                     }
                 ]
             },
             {
                 id: 'bookstore',
                 name: 'Книжный магазин',
-                description: 'Книги для всех возрастов и вкусов',
-                basePrice: 27000,
-                baseIncome: 25,
+                description: 'Займемся бизнесом? Тогда давай приобретем книжный магазин',
+                basePrice: 2000,
+                baseIncome: 200,
                 icon: 'fas fa-book-open',
                 category: 'retail',
                 upgrades: [
                     {
                         name: 'Детский отдел',
-                        description: 'Увеличивает доход на 7 RCC',
-                        price: 7500,
-                        incomeIncrease: 7
+                        description: 'Увеличивает доход на 150',
+                        price: 1500,
+                        incomeIncrease: 150
                     },
                     {
                         name: 'Кофейня внутри',
-                        description: 'Увеличивает доход на 20 RCC',
-                        price: 20000,
-                        incomeIncrease: 20
+                        description: 'Увеличивает доход на 250 RCC',
+                        price: 2000,
+                        incomeIncrease: 250
                     },
                     {
                         name: 'Авторские встречи',
-                        description: 'Увеличивает доход на 40 RCC',
-                        price: 50000,
-                        incomeIncrease: 40
+                        description: 'Увеличивает доход на 500 RCC',
+                        price: 3000,
+                        incomeIncrease: 500
                     }
                 ]
             },
             {
                 id: 'it-company',
-                name: 'IT-компания',
-                description: 'Разработка программного обеспечения',
-                basePrice: 110000,
-                baseIncome: 90,
+                name: 'Тренировка пасов',
+                description: 'Попасуемся? Давай проверим технику твоих пасов!',
+                basePrice: 1500,
                 icon: 'fas fa-code',
                 category: 'tech',
                 upgrades: [
                     {
-                        name: 'Новые проекты',
-                        description: 'Увеличивает доход на 40 RCC',
-                        price: 50000,
-                        incomeIncrease: 40
+                        name: 'С тренером',
+                        description: 'Тренер тебя ждет... Скорее собирайся и беги на поле',
+                        price: 2500,
                     },
                     {
-                        name: 'Исследовательский отдел',
-                        description: 'Увеличивает доход на 100 RCC',
-                        price: 120000,
-                        incomeIncrease: 100
+                        name: 'Легендарный тренер',
+                        description: 'Не заставляй тренера тебя ждать!',
+                        price: 6000,
                     },
                     {
                         name: 'Международные клиенты',
-                        description: 'Увеличивает доход на 210 RCC',
-                        price: 250000,
-                        incomeIncrease: 210
+                        description: 'Увеличивает доход на 5000 RCC',
+                        price: 25000,
+                        incomeIncrease: 5000
                     }
                 ]
             },
             {
                 id: 'school',
-                name: 'Частная школа',
-                description: 'Качественное образование для детей',
-                basePrice: 85000,
-                baseIncome: 50,
+                name: 'Тренировка ударов',
+                description: 'ЭЙ! Пора начать тренировать удары',
+                basePrice: 1500,
                 icon: 'fas fa-graduation-cap',
                 category: 'education',
                 upgrades: [
                     {
-                        name: 'Дополнительные курсы',
-                        description: 'Увеличивает доход на 30 RCC',
-                        price: 37500,
-                        incomeIncrease: 30
+                        name: 'С тренером',
+                        description: 'Тренер тебя ждет... Скорее собирайся и беги на поле',
+                        price: 2500,
                     },
                     {
-                        name: 'Спортивные секции',
-                        description: 'Увеличивает доход на 65 RCC',
-                        price: 75000,
-                        incomeIncrease: 65
+                        name: 'Легендарный тренер',
+                        description: 'Не заставляй тренера тебя ждать!',
+                        price: 6000,
                     },
-                    {
-                        name: 'Международная программа',
-                        description: 'Увеличивает доход на 140 RCC',
-                        price: 150000,
-                        incomeIncrease: 140
-                    }
                 ]
             }
         ];
@@ -978,28 +924,28 @@
                 id: 'opera',
                 name: 'Оперный театр',
                 description: 'Вершина музыкального искусства',
-                basePrice: 400000,
-                baseIncome: 390,
+                basePrice: 8000,
+                baseIncome: 1200,
                 icon: 'fas fa-music',
                 category: 'entertainment',
                 upgrades: [
                     {
                         name: 'Гастроли звезд',
-                        description: 'Увеличивает доход на 90 RCC',
-                        price: 100000,
-                        incomeIncrease: 90
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Оркестр мирового уровня',
-                        description: 'Увеличивает доход на 210 RCC',
-                        price: 250000,
-                        incomeIncrease: 210
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Золотой зал',
-                        description: 'Увеличивает доход на 490 RCC',
-                        price: 500000,
-                        incomeIncrease: 490
+                        description: 'Увеличивает доход на 5000 RCC',
+                        price: 20000,
+                        incomeIncrease: 5000
                     }
                 ]
             },
@@ -1007,28 +953,28 @@
                 id: 'space-tourism',
                 name: 'Космический туризм',
                 description: 'Путешествия за пределы Земли',
-                basePrice: 1200000,
-                baseIncome: 1000,
+                basePrice: 12000,
+                baseIncome: 2200,
                 icon: 'fas fa-rocket',
                 category: 'tech',
                 upgrades: [
                     {
                         name: 'Новые космические корабли',
-                        description: 'Увеличивает доход на 490 RCC',
-                        price: 500000,
-                        incomeIncrease: 490
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Лунная база',
-                        description: 'Увеличивает доход на 1000 RCC',
-                        price: 1500000,
-                        incomeIncrease: 1000
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Марсианская колония',
-                        description: 'Увеличивает доход на 4000 RCC',
-                        price: 5000000,
-                        incomeIncrease: 4000
+                        description: 'Увеличивает доход на 5000 RCC',
+                        price: 20000,
+                        incomeIncrease: 5000
                     }
                 ]
             },
@@ -1036,27 +982,27 @@
                 id: 'ai-research',
                 name: 'ИИ-исследовательский центр',
                 description: 'Разработка искусственного интеллекта',
-                basePrice: 5200000,
+                basePrice: 16000,
                 baseIncome: 4000,
                 icon: 'fas fa-robot',
                 category: 'tech',
                 upgrades: [
                     {
                         name: 'Квантовые компьютеры',
-                        description: 'Увеличивает доход на 1500 RCC',
-                        price: 2500000,
-                        incomeIncrease: 1500
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Нейросети нового поколения',
-                        description: 'Увеличивает доход на 5000 RCC',
-                        price: 7500000,
-                        incomeIncrease: 5000
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Искусственный суперинтеллект',
                         description: 'Увеличивает доход на 5000 RCC',
-                        price: 20000000,
+                        price: 20000,
                         incomeIncrease: 5000
                     }
                 ]
@@ -1065,28 +1011,28 @@
                 id: 'luxury-hotel',
                 name: 'Роскошный отель',
                 description: '5-звездочный отель с лучшим сервисом',
-                basePrice: 700000,
-                baseIncome: 400,
+                basePrice: 20000,
+                baseIncome: 5000,
                 icon: 'fas fa-hotel',
                 category: 'services',
                 upgrades: [
                     {
                         name: 'Спа-комплекс',
-                        description: 'Увеличивает доход на 210 RCC',
-                        price: 250000,
-                        incomeIncrease: 210
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Мишленовский ресторан',
-                        description: 'Увеличивает доход на 490 RCC',
-                        price: 500000,
-                        incomeIncrease: 490
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Персональные виллы',
-                        description: 'Увеличивает доход на 800 RCC',
-                        price: 1000000,
-                        incomeIncrease: 800
+                        description: 'Увеличивает доход на 5000 RCC',
+                        price: 20000,
+                        incomeIncrease: 5000
                     }
                 ]
             },
@@ -1094,28 +1040,28 @@
                 id: 'film-studio',
                 name: 'Киностудия',
                 description: 'Производство фильмов и сериалов',
-                basePrice: 950000,
-                baseIncome: 700,
+                basePrice: 24000,
+                baseIncome: 6000,
                 icon: 'fas fa-film',
                 category: 'entertainment',
                 upgrades: [
                     {
                         name: 'Голливудские контракты',
-                        description: 'Увеличивает доход на 200 RCC',
-                        price: 375000,
-                        incomeIncrease: 200
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Собственные студии',
-                        description: 'Увеличивает доход на 500 RCC',
-                        price: 750000,
-                        incomeIncrease: 500
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Оскароносные проекты',
-                        description: 'Увеличивает доход на 1000 RCC',
-                        price: 2000000,
-                        incomeIncrease: 1000
+                        description: 'Увеличивает доход на 5000 RCC',
+                        price: 20000,
+                        incomeIncrease: 5000
                     }
                 ]
             }
@@ -1127,28 +1073,28 @@
                 id: 'casino',
                 name: 'Казино',
                 description: 'Игры и развлечения для взрослых',
-                basePrice: 40000000,
-                baseIncome: 6500,
+                basePrice: 28000,
+                baseIncome: 7000,
                 icon: 'fas fa-dice',
                 category: 'entertainment',
                 upgrades: [
                     {
                         name: 'VIP-зал',
-                        description: 'Увеличивает доход на 500 RCC',
-                        price: 1000000,
-                        incomeIncrease: 500
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Отель для гостей',
-                        description: 'Увеличивает доход на 1000 RCC',
-                        price: 3000000,
-                        incomeIncrease: 1000
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Мировые турниры',
                         description: 'Увеличивает доход на 10000 RCC',
-                        price: 80000000,
-                        incomeIncrease: 10000
+                        price: 20000,
+                        incomeIncrease: 5000
                     }
                 ]
             },
@@ -1156,27 +1102,27 @@
                 id: 'private-island',
                 name: 'Частный остров',
                 description: 'Эксклюзивный курорт для избранных',
-                basePrice: 50000000,
-                baseIncome: 8500,
+                basePrice: 32000,
+                baseIncome: 8000,
                 icon: 'fas fa-umbrella-beach',
                 category: 'services',
                 upgrades: [
                     {
                         name: 'Яхтенный клуб',
-                        description: 'Увеличивает доход на 1000 RCC',
-                        price: 2500000,
-                        incomeIncrease: 1000
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Подводный ресторан',
-                        description: 'Увеличивает доход на 2000 RCC',
-                        price: 5000000,
-                        incomeIncrease: 2000
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Элитные виллы',
                         description: 'Увеличивает доход на 5000 RCC',
-                        price: 15000000,
+                        price: 20000,
                         incomeIncrease: 5000
                     }
                 ]
@@ -1185,28 +1131,28 @@
                 id: 'football-club',
                 name: 'Футбольный клуб',
                 description: 'Профессиональная спортивная команда',
-                basePrice: 100000000,
-                baseIncome: 10000,
+                basePrice: 36000,
+                baseIncome: 9000,
                 icon: 'fas fa-futbol',
                 category: 'entertainment',
                 upgrades: [
                     {
                         name: 'Звездные игроки',
-                        description: 'Увеличивает доход на 2500 RCC',
-                        price: 5000000,
-                        incomeIncrease: 2500
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Новый стадион',
-                        description: 'Увеличивает доход на 5000 RCC',
-                        price: 15000000,
-                        incomeIncrease: 5000
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Международные титулы',
-                        description: 'Увеличивает доход на 7000 RCC',
-                        price: 30000000,
-                        incomeIncrease: 7000
+                        description: 'Увеличивает доход на 5000 RCC',
+                        price: 20000,
+                        incomeIncrease: 5000
                     }
                 ]
             },
@@ -1214,28 +1160,28 @@
                 id: 'fashion-brand',
                 name: 'Модный дом',
                 description: 'Элитная одежда и аксессуары',
-                basePrice: 500000000,
-                baseIncome: 15000,
+                basePrice: 40000,
+                baseIncome: 10000,
                 icon: 'fas fa-tshirt',
                 category: 'retail',
                 upgrades: [
                     {
                         name: 'Неделя моды',
-                        description: 'Увеличивает доход на 900 RCC',
-                        price: 1500000,
-                        incomeIncrease: 900
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Бутики по всему миру',
-                        description: 'Увеличивает доход на 1500 RCC',
-                        price: 4000000,
-                        incomeIncrease: 1500
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Коллаборации со звездами',
-                        description: 'Увеличивает доход на 1500 RCC',
-                        price: 10000000,
-                        incomeIncrease: 1500
+                        description: 'Увеличивает доход на 5000 RCC',
+                        price: 20000,
+                        incomeIncrease: 5000
                     }
                 ]
             },
@@ -1243,27 +1189,27 @@
                 id: 'media-empire',
                 name: 'Медиа-империя',
                 description: 'Телеканалы, газеты и онлайн-платформы',
-                basePrice: 1750000000,
-                baseIncome: 3750,
+                basePrice: 44000,
+                baseIncome: 12000,
                 icon: 'fas fa-tv',
                 category: 'entertainment',
                 upgrades: [
                     {
                         name: 'Глобальные каналы',
-                        description: 'Увеличивает доход на 1500 RCC',
-                        price: 3750000,
-                        incomeIncrease: 1500
+                        description: 'Увеличивает доход на 2000 RCC',
+                        price: 10000,
+                        incomeIncrease: 2000
                     },
                     {
                         name: 'Стриминговый сервис',
-                        description: 'Увеличивает доход на 3000 RCC',
-                        price: 10000000,
-                        incomeIncrease: 3000
+                        description: 'Увеличивает доход на 3500 RCC',
+                        price: 15000,
+                        incomeIncrease: 3500
                     },
                     {
                         name: 'Эксклюзивный контент',
                         description: 'Увеличивает доход на 5000 RCC',
-                        price: 25000000,
+                        price: 20000,
                         incomeIncrease: 5000
                     }
                 ]
@@ -1495,8 +1441,8 @@
                 container.innerHTML = `
                     <div class="col-span-3 bg-yellow-50/80 border border-yellow-200 rounded-lg p-4 text-center">
                         <p class="text-yellow-700">${activeCategory === 'all' ? 
-                            'Вы уже открыли все доступные бизнесы этого типа!' : 
-                            'В этой категории нет доступных бизнесов или они уже куплены!'}</p>
+                            'Вы уже открыли все доступные бизнесы и тренировки этого типа!' : 
+                            'В этой категории нет доступных бизнесов и тренировок или они уже куплены!'}</p>
                     </div>
                 `;
             }
@@ -1656,7 +1602,7 @@
             if (ownedBusinesses.length === 0) {
                 container.innerHTML = `
                     <div class="bg-yellow-50/80 border border-yellow-200 rounded-lg p-4 text-center">
-                        <p class="text-yellow-700">У вас пока нет бизнесов. Нажмите "Открыть бизнес", чтобы начать!</p>
+                        <p class="text-yellow-700">У вас пока нет бизнесов и тренировок. Нажмите "Открыть бизнес", чтобы начать развитие!</p>
                     </div>
                 `;
                 return;
